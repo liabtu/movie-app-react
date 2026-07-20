@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_KEY = 'bef98b8d9a1c948a665bfaaf8a447551';
+const API_KEY = process.env.REACT_APP_TMDB_API_KEY;
 const BASE_URL = 'https://api.themoviedb.org/3';
 
 export const movieApi = axios.create({
